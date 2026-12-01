@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.15] - 2026-12-01
+### Changed
+- Ships Launcher Engine 1.13: **Help** (Private tools, shown while unlocked) mentions the **Password...** button.
+- About says what's new in 1.15.
+
 ## [1.14] - 2026-11-24
 
 ### Added
