@@ -9,8 +9,8 @@ All notable changes to this project are documented here. The format follows
 ## [1.18] - 2026-12-02
 ### Added
 - Ships Launcher Engine 1.16: when a Docker web app has no container at all, **Start it** runs
-  `docker compose up -d` for its service from a compose file listed in `"ComposeFiles"` in
-  `%APPDATA%\Home Launcher\settings.json`, then opens the app once it answers.
+  `docker compose up -d` for its service from a compose file in one of your **Compose folders...** (a new button
+  beside Tools folder..., with Add folder and Remove folder), then opens the app once it answers.
 - About says what's new in 1.18.
 
 ## [1.17] - 2026-12-02

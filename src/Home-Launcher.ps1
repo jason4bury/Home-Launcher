@@ -47,7 +47,7 @@ $script:AppDate      = '2026-12-02'
 $script:AppCopyright = 'Copyright (c) 2026 Jason Rhodes'
 $script:AppId        = 'jason4bury.Home-Launcher'   # taskbar ID; New-HomeLauncherShortcut.ps1 uses the same one
 $script:MinEngine    = '1.11'                       # the Unlock/Lock button
-$script:AppNote      = "New in 1.18: Start it also starts a Docker web app that has no container yet, from the compose files listed in settings.json (Launcher Engine 1.16)."
+$script:AppNote      = "New in 1.18: Compose folders... tells the launcher where your compose files are, so Start it can start a Docker web app that has no container yet (Launcher Engine 1.16)."
 
 # WPF needs a single-threaded apartment. The shortcut and powershell.exe
 # -STA already are; relaunch anything else (e.g. some pwsh hosts), hidden.
