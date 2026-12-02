@@ -6,6 +6,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.17] - 2026-12-02
+### Added
+- Ships Launcher Engine 1.15: the Docker web apps (MP3 Library, MP3 Playlist Editor, Music Video Cataloguer,
+  Music Stats, Container Dashboard Status, Disk Space Over Time) now have their image in the profile, so they
+  open on the port their container really uses. Change a port in your compose file and the launcher follows it.
+- A stopped container can be started from the *isn't running* message with **Start it**.
+- About says what's new in 1.17.
+
 ## [1.16] - 2026-12-02
 ### Added
 - Ships Launcher Engine 1.14: opening a web app (MP3 Library, Music Stats, Disk Space Over Time and the rest) first

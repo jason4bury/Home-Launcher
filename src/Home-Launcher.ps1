@@ -42,12 +42,12 @@
 #  entry and the release folder ("Home Launcher v1.03").
 # ------------------------------------------------------------------------
 $script:AppName      = 'Home Launcher'
-$script:AppVersion   = '1.16'
+$script:AppVersion   = '1.17'
 $script:AppDate      = '2026-12-02'
 $script:AppCopyright = 'Copyright (c) 2026 Jason Rhodes'
 $script:AppId        = 'jason4bury.Home-Launcher'   # taskbar ID; New-HomeLauncherShortcut.ps1 uses the same one
 $script:MinEngine    = '1.11'                       # the Unlock/Lock button
-$script:AppNote      = "New in 1.16: web apps are checked before they open, with a message if one isn't running (Launcher Engine 1.14)."
+$script:AppNote      = "New in 1.17: Docker web apps open on the port their container uses, and a stopped one can be started from the launcher (Launcher Engine 1.15)."
 
 # WPF needs a single-threaded apartment. The shortcut and powershell.exe
 # -STA already are; relaunch anything else (e.g. some pwsh hosts), hidden.

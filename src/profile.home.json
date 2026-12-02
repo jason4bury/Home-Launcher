@@ -26,11 +26,11 @@
   "Categories": ["Media", "Docker", "Utilities", "Private"],
   "Exclude": ["Home-Launcher", "Private", "Launcher-Engine"],
   "Tools": {
-    "Container-Dashboard-Status": { "Url": "http://localhost:3040" },
-    "Disk-Space-Over-Time":       { "Url": "http://localhost:3060" },
-    "Music-Video-Cataloguer":     { "Url": "http://localhost:3001" },
-    "MP3-Library":                { "Url": "http://localhost:3000" },
-    "MP3-Playlist-Editor":        { "Url": "http://localhost:3002" },
-    "Music-Stats":                { "Url": "http://localhost:3050" }
+    "Container-Dashboard-Status": { "Url": "http://localhost:3040", "Image": "jason4bury/container-dashboard-status" },
+    "Disk-Space-Over-Time":       { "Url": "http://localhost:3060", "Image": "jason4bury/disk-space-over-time" },
+    "Music-Video-Cataloguer":     { "Url": "http://localhost:3001", "Image": "jason4bury/music-video-cataloguer" },
+    "MP3-Library":                { "Url": "http://localhost:3000", "Image": "jason4bury/mp3-library" },
+    "MP3-Playlist-Editor":        { "Url": "http://localhost:3002", "Image": "jason4bury/mp3-playlist-editor" },
+    "Music-Stats":                { "Url": "http://localhost:3050", "Image": "jason4bury/music-stats" }
   }
 }
