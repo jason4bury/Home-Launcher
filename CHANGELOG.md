@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.16] - 2026-12-02
+### Added
+- Ships Launcher Engine 1.14: opening a web app (MP3 Library, Music Stats, Disk Space Over Time and the rest) first
+  checks it answers. If it isn't running, a message in the launcher's look says so, such as *Music Stats isn't running*,
+  with **Try again**, **Open anyway** and **Close**, instead of a browser tab that can't reach the page.
+- About says what's new in 1.16.
+
 ## [1.15] - 2026-12-01
 ### Changed
 - Ships Launcher Engine 1.13: **Help** (Private tools, shown while unlocked) mentions the **Password...** button.
