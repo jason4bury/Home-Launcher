@@ -6,14 +6,14 @@
 
 One window that lists every Home tool, shows its version and opens it, its folder, its help guide or its GitHub repo.
 
-![Version](https://img.shields.io/badge/version-v1.18-blue) ![Platform](https://img.shields.io/badge/platform-Windows-0078D6) ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207-5391FE) ![Licence](https://img.shields.io/badge/licence-MIT-green) ![Last commit](https://img.shields.io/github/last-commit/jason4bury/Home-Launcher)
+![Version](https://img.shields.io/badge/version-v1.19-blue) ![Platform](https://img.shields.io/badge/platform-Windows-0078D6) ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207-5391FE) ![Licence](https://img.shields.io/badge/licence-MIT-green) ![Last commit](https://img.shields.io/github/last-commit/jason4bury/Home-Launcher)
 
 ## ✨ Features
 
 A PowerShell/WPF window built on the shared Launcher Engine. It looks in the Home folder, and in `Home\Private\` only once unlocked.
 
 - **Finds the tools itself.** Every folder next to `Home-Launcher\` with a `Builds\` or `Source\` folder is a tool. A new tool appears on the next start (or F5) with nothing to register.
-- **Sections**: Media, Docker, Utilities, and Private (once unlocked). Each section is a tab along the top, with its tool count; the launcher remembers the last tab. Each tool's section is the `Category` in its own `launcher.json`.
+- **Sections**: Music, Films & TV, Server & Network, PC & Windows, Fun & Home, and Private (once unlocked). Each section is a tab along the top, with its tool count; the launcher remembers the last tab. Each tool's section is the `Category` in its own `launcher.json`.
 - **Tiles or a list.** **View** switches between tiles and a compact list with one row per tool. Each tile shows the tool's icon, name, version, last-updated date and one-line description, all read from the tool's own `build.json`, `CHANGELOG.md` and `README.md`.
 - **Starts the right thing**: the tool's script release through `Builds\<App Name>.lnk` (made by its `Build.cmd`), else the newest `<App Name> v<version>.exe` in its `Builds\`, or the main script in `Source\src\` if there's no build yet. Tools that need admin rights, such as Winget Update Manager, say **Open as admin**; any other tool can be started with **Run as admin**.
 - **Docker web apps** (MP3 Library, MP3 Playlist Editor, Music Video Cataloguer) open their page in the browser, on the port their container uses (asked from Docker, so a port changed in your compose file is followed), after checking they're running. If one isn't, the launcher says so instead of opening a page that can't be reached, and **Start it** starts a stopped container, or runs `docker compose up -d` for an app with no container yet when its compose folder is added with **Compose folders...** (Add folder, Remove folder).
@@ -36,7 +36,7 @@ A PowerShell/WPF window built on the shared Launcher Engine. It looks in the Hom
 
 ## 📦 Installation
 
-1. Download `Home-Launcher-v1.18.zip` from the [latest release](../../releases/latest).
+1. Download `Home-Launcher-v1.19.zip` from the [latest release](../../releases/latest).
 2. Right-click the zip, choose **Properties**, tick **Unblock** and click OK, *before* extracting it. Files from the internet carry Windows' Mark of the Web, which makes Windows warn about or block scripts.
 3. Extract it into `Home\Home-Launcher\Builds\`. You get a `Home Launcher v1.14` folder, and from there the launcher finds the tools in `Home\` with no setup. Anywhere else, use **Tools folder...** once to point it at the Home folder.
 4. Double-click **Home Launcher.cmd** in that folder. It makes a **Home Launcher** shortcut in the folder and in the Start menu, then starts the launcher.

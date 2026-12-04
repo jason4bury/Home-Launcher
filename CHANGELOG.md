@@ -6,6 +6,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.19] - 2026-12-04
+### Changed
+- New tabs: **Music**, **Films & TV**, **Server & Network**, **PC & Windows**, **Fun & Home** and **Private**
+  replace Media, Docker and Utilities. Each tool's `launcher.json` Category was updated to match.
+- Private tools that were filed under Utilities (Backup Checker, Fresh Start and others) now sit in the Private tab
+  when unlocked, instead of among the public tools.
+- About says what's new in 1.19.
+
 ## [1.18] - 2026-12-02
 ### Added
 - Ships Launcher Engine 1.16: when a Docker web app has no container at all, **Start it** runs
