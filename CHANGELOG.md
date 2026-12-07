@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.20] - 2026-12-07
+### Added
+- New **After Hours** tab, after Private, for the adult tools: After Hours Movie Toolkit, Stash Toolkit,
+  Stash Library Check, Back Room and Celebrity Image Gallery. Like Private, it only shows once unlocked.
+  Each of those tools' `launcher.json` Category is now `After Hours`.
+- About says what's new in 1.20.
+
 ## [1.19] - 2026-12-04
 ### Changed
 - New tabs: **Music**, **Films & TV**, **Server & Network**, **PC & Windows**, **Fun & Home** and **Private**
