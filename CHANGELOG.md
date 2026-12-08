@@ -6,6 +6,16 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.22] - 2026-12-08
+### Removed
+- The **After Hours** tab. Its tools now have their own private launcher, which sits in the Private tab
+  once unlocked.
+
+### Added
+- `HideCategories` in `profile.home.json` (`["After Hours"]`): tools whose `launcher.json` Category is in that list
+  are left out of the launcher, so a set of tools with a launcher of their own doesn't show twice.
+- About says what's new in 1.22.
+
 ## [1.21] - 2026-12-08
 ### Added
 - New **Reference** tab, right after Fun & Home, for look-it-up tools such as Titanic Passenger Explorer.

@@ -42,12 +42,12 @@
 #  entry and the release folder ("Home Launcher v1.03").
 # ------------------------------------------------------------------------
 $script:AppName      = 'Home Launcher'
-$script:AppVersion   = '1.21'
+$script:AppVersion   = '1.22'
 $script:AppDate      = '2026-12-08'
 $script:AppCopyright = 'Copyright (c) 2026 Jason Rhodes'
 $script:AppId        = 'jason4bury.Home-Launcher'   # taskbar ID; New-HomeLauncherShortcut.ps1 uses the same one
 $script:MinEngine    = '1.11'                       # the Unlock/Lock button
-$script:AppNote      = "New in 1.21: a Reference tab, after Fun & Home, for look-it-up tools such as Titanic Passenger Explorer."
+$script:AppNote      = "New in 1.22: the After Hours tab is gone. Those tools now have their own private launcher, found in the Private tab once unlocked."
 
 # WPF needs a single-threaded apartment. The shortcut and powershell.exe
 # -STA already are; relaunch anything else (e.g. some pwsh hosts), hidden.
@@ -91,6 +91,28 @@ if (-not $script:EngineCandidates) {
 if ([version]$script:EngineVersion -lt [version]$script:MinEngine) {
     Show-StartupError "$script:AppName needs Launcher Engine v$script:MinEngine or later; this one is v$script:EngineVersion.`n`nUpdate E:\Created\_shared\Launcher-Engine\Source\ and run Build.cmd again."
     exit 1
+}
+
+# ------------------------------------------------------------------------
+#  HideCategories: tools whose Category is in the profile's HideCategories
+#  list (such as "After Hours", which has its own launcher) are left out.
+#  The engine's Get-LauncherTools is wrapped, so nothing else changes.
+# ------------------------------------------------------------------------
+$script:EngineGetTools = ${function:Get-LauncherTools}
+
+function Get-LauncherTools {
+    <# The engine's Get-LauncherTools, without the tools in the profile's HideCategories. #>
+    param(
+        [Parameter(Mandatory)][object]$LauncherProfile,
+        [Parameter(Mandatory)][AllowEmptyCollection()][string[]]$Roots,
+        [string[]]$PrivateRoots = @(),
+        [switch]$IncludePrivate,
+        [object]$UrlOverrides
+    )
+    $tools = @(& $script:EngineGetTools @PSBoundParameters)
+    $hide = @($LauncherProfile.HideCategories) | Where-Object { $_ }
+    if ($hide.Count) { $tools = @($tools | Where-Object { $hide -notcontains $_.Category }) }
+    return $tools
 }
 
 # ------------------------------------------------------------------------
