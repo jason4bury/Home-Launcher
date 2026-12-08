@@ -23,7 +23,7 @@
   "WindowWidth": 1400,
   "WindowHeight": 740,
   "DefaultCategory": "Tools",
-  "Categories": ["Music", "Films & TV", "Server & Network", "PC & Windows", "Fun & Home", "Private", "After Hours"],
+  "Categories": ["Music", "Films & TV", "Server & Network", "PC & Windows", "Fun & Home", "Reference", "Private", "After Hours"],
   "Exclude": ["Home-Launcher", "Private", "Launcher-Engine"],
   "Tools": {
     "Container-Dashboard-Status": { "Url": "http://localhost:3040", "Image": "jason4bury/container-dashboard-status" },

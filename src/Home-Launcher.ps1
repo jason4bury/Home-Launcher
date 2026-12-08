@@ -42,12 +42,12 @@
 #  entry and the release folder ("Home Launcher v1.03").
 # ------------------------------------------------------------------------
 $script:AppName      = 'Home Launcher'
-$script:AppVersion   = '1.20'
-$script:AppDate      = '2026-12-07'
+$script:AppVersion   = '1.21'
+$script:AppDate      = '2026-12-08'
 $script:AppCopyright = 'Copyright (c) 2026 Jason Rhodes'
 $script:AppId        = 'jason4bury.Home-Launcher'   # taskbar ID; New-HomeLauncherShortcut.ps1 uses the same one
 $script:MinEngine    = '1.11'                       # the Unlock/Lock button
-$script:AppNote      = "New in 1.20: an After Hours tab for the adult tools (After Hours Movie Toolkit, Stash Toolkit, Stash Library Check, Back Room, Celebrity Image Gallery). Like Private, it only shows once unlocked."
+$script:AppNote      = "New in 1.21: a Reference tab, after Fun & Home, for look-it-up tools such as Titanic Passenger Explorer."
 
 # WPF needs a single-threaded apartment. The shortcut and powershell.exe
 # -STA already are; relaunch anything else (e.g. some pwsh hosts), hidden.

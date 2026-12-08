@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.21] - 2026-12-08
+### Added
+- New **Reference** tab, right after Fun & Home, for look-it-up tools such as Titanic Passenger Explorer.
+  Before this, a tool with Category `Reference` got a tab at the very end, after After Hours.
+- About says what's new in 1.21.
+
 ## [1.20] - 2026-12-07
 ### Added
 - New **After Hours** tab, after Private, for the adult tools: After Hours Movie Toolkit, Stash Toolkit,
