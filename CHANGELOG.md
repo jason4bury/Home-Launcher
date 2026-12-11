@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.23] - 2026-12-11
+### Added
+- Music Video Finder in the profile: opens `http://localhost:3090` (or the port its Docker container uses), with
+  Start it when the container is stopped.
+
 ## [1.22] - 2026-12-08
 ### Removed
 - The **After Hours** tab. Its tools now have their own private launcher, which sits in the Private tab

@@ -42,12 +42,12 @@
 #  entry and the release folder ("Home Launcher v1.03").
 # ------------------------------------------------------------------------
 $script:AppName      = 'Home Launcher'
-$script:AppVersion   = '1.22'
+$script:AppVersion   = '1.23'
 $script:AppDate      = '2026-12-08'
 $script:AppCopyright = 'Copyright (c) 2026 Jason Rhodes'
 $script:AppId        = 'jason4bury.Home-Launcher'   # taskbar ID; New-HomeLauncherShortcut.ps1 uses the same one
 $script:MinEngine    = '1.11'                       # the Unlock/Lock button
-$script:AppNote      = "New in 1.22: the After Hours tab is gone. Those tools now have their own private launcher, found in the Private tab once unlocked."
+$script:AppNote      = "New in 1.23: Music Video Finder opens in your browser from the Music tab, like your other Docker apps."
 
 # WPF needs a single-threaded apartment. The shortcut and powershell.exe
 # -STA already are; relaunch anything else (e.g. some pwsh hosts), hidden.

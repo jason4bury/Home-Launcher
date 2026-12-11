@@ -32,6 +32,7 @@
     "Music-Video-Cataloguer":     { "Url": "http://localhost:3001", "Image": "jason4bury/music-video-cataloguer" },
     "MP3-Library":                { "Url": "http://localhost:3000", "Image": "jason4bury/mp3-library" },
     "MP3-Playlist-Editor":        { "Url": "http://localhost:3002", "Image": "jason4bury/mp3-playlist-editor" },
-    "Music-Stats":                { "Url": "http://localhost:3050", "Image": "jason4bury/music-stats" }
+    "Music-Stats":                { "Url": "http://localhost:3050", "Image": "jason4bury/music-stats" },
+    "Music-Video-Finder":         { "Url": "http://localhost:3090", "Image": "jason4bury/music-video-finder" }
   }
 }
