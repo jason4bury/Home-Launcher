@@ -12,12 +12,12 @@
     "Background": "#F3F5F8"
   },
   "PrivateLock": true,
-  "PrivateRoots": ["..\\Private"],
+  "PrivateRoots": ["..\\..\\Private"],
   "PrivateCategory": "Private",
   "IdleLockMinutes": 10,
   "Vault": {
-    "Image": "..\\_vault\\Private.vhdx",
-    "MountPath": "..\\Private"
+    "Image": "..\\..\\_vault\\Private.vhdx",
+    "MountPath": "..\\..\\Private"
   },
   "SectionTabs": true,
   "WindowWidth": 1400,
@@ -25,7 +25,7 @@
   "DefaultCategory": "Tools",
   "Categories": ["Music", "Films & TV", "Server & Network", "PC & Windows", "Fun & Home", "Reference", "Private"],
   "HideCategories": ["After Hours"],
-  "Exclude": ["Home-Launcher", "Private", "Launcher-Engine"],
+  "Exclude": ["Home-Launcher", "Launcher-Engine"],
   "Tools": {
     "Container-Dashboard-Status": { "Url": "http://localhost:3040", "Image": "jason4bury/container-dashboard-status" },
     "Disk-Space-Over-Time":       { "Url": "http://localhost:3060", "Image": "jason4bury/disk-space-over-time" },

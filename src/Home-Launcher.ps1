@@ -8,8 +8,8 @@
     Start-Launcher. The engine finds the tools in the Home folder (the
     folder that holds Home-Launcher\) and shows them as tiles.
 
-    Private tools in Home\Private\ stay hidden until Unlock (or Ctrl+Shift+U) and the
-    launcher password. If Home\_vault\Private.vhdx exists, the same
+    Private tools in the Private folder beside Home (E:\Created\Private\) stay hidden until Unlock (or Ctrl+Shift+U) and the
+    launcher password. If E:\Created\_vault\Private.vhdx exists, the same
     password also unlocks that BitLocker vault (UAC prompt), and locking
     or closing the launcher locks it again.
 
@@ -42,12 +42,12 @@
 #  entry and the release folder ("Home Launcher v1.03").
 # ------------------------------------------------------------------------
 $script:AppName      = 'Home Launcher'
-$script:AppVersion   = '1.23'
+$script:AppVersion   = '1.24'
 $script:AppDate      = '2026-12-08'
 $script:AppCopyright = 'Copyright (c) 2026 Jason Rhodes'
 $script:AppId        = 'jason4bury.Home-Launcher'   # taskbar ID; New-HomeLauncherShortcut.ps1 uses the same one
 $script:MinEngine    = '1.11'                       # the Unlock/Lock button
-$script:AppNote      = "New in 1.23: Music Video Finder opens in your browser from the Music tab, like your other Docker apps."
+$script:AppNote      = "New in 1.24: private tools now live in E:\Created\Private, beside Home instead of inside it."
 
 # WPF needs a single-threaded apartment. The shortcut and powershell.exe
 # -STA already are; relaunch anything else (e.g. some pwsh hosts), hidden.

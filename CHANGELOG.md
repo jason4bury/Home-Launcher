@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.24] - 2026-12-13
+### Changed
+- Private tools now live in `E:\Created\Private`, beside Home rather than inside it. `PrivateRoots` and the vault's
+  `MountPath` are `..\..\Private` (and the vault image `..\..\_vault\Private.vhdx`); `Private` is no longer in `Exclude`.
+- About says what's new in 1.24.
+
 ## [1.23] - 2026-12-11
 ### Added
 - Music Video Finder in the profile: opens `http://localhost:3090` (or the port its Docker container uses), with
