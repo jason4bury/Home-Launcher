@@ -42,12 +42,12 @@
 #  entry and the release folder ("Home Launcher v1.03").
 # ------------------------------------------------------------------------
 $script:AppName      = 'Home Launcher'
-$script:AppVersion   = '1.24'
+$script:AppVersion   = '1.25'
 $script:AppDate      = '2026-12-08'
 $script:AppCopyright = 'Copyright (c) 2026 Jason Rhodes'
 $script:AppId        = 'jason4bury.Home-Launcher'   # taskbar ID; New-HomeLauncherShortcut.ps1 uses the same one
 $script:MinEngine    = '1.11'                       # the Unlock/Lock button
-$script:AppNote      = "New in 1.24: private tools now live in E:\Created\Private, beside Home instead of inside it."
+$script:AppNote      = "New in 1.25: choosing a folder opens Windows' own Explorer-style folder window."
 
 # WPF needs a single-threaded apartment. The shortcut and powershell.exe
 # -STA already are; relaunch anything else (e.g. some pwsh hosts), hidden.

@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.25] - 2026-12-13
+### Changed
+- Launcher Engine 1.17: choosing a folder (Add folder, Compose folders...) opens Windows' own Explorer-style folder
+  window instead of the old "Browse For Folder" tree.
+- About says what's new in 1.25.
+
 ## [1.24] - 2026-12-13
 ### Changed
 - Private tools now live in `E:\Created\Private`, beside Home rather than inside it. `PrivateRoots` and the vault's
