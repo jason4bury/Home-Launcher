@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.26] - 2026-12-19
+### Added
+- Launcher Engine 1.18: a loading popup while the launcher starts, with its logo, a progress bar and which app it is
+  reading, so you can see it's on its way. It closes when the window appears, which is also about a quarter of a
+  second sooner than before.
+- About says what's new in 1.26.
+
 ## [1.25] - 2026-12-13
 ### Changed
 - Launcher Engine 1.17: choosing a folder (Add folder, Compose folders...) opens Windows' own Explorer-style folder
