@@ -14,6 +14,9 @@ All notable changes to this project are documented here. The format follows
   release page. No account, token or personal details are sent; private tools and private repos are skipped; each
   request gives up after 15 seconds, and if GitHub says too many checks for now it waits and notes it in
   `launcher.log`. Help explains it.
+- `GitHubOwner`: "jason4bury" in the profile, so on a PC set up from the kit (no `.git` folders) each app's repo is
+  found from its folder name. All 81 public Home and `_shared` app folders match their repo names; Media Share Mapper,
+  whose repo is private, is marked `"-"` in `GitHubRepos` so it isn't asked for.
 - About says what's new in 1.27.
 
 ## [1.26] - 2026-12-19

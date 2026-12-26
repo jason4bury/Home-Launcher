@@ -89,6 +89,7 @@ To set up the vault, follow "Vault setup" in the Launcher & GitHub Standards Pro
 | `Theme` | `Accent`, `AccentText`, `Highlight` and `Background` colours |
 | `Categories` | The order the sections (tabs) are shown in |
 | `SectionTabs` | `true` shows the sections as tabs |
+| `GitHubOwner`, `GitHubRepos` | `jason4bury`: on a PC without the tools' `.git` folders (one set up from the kit), each public app's repo is `jason4bury/<folder name>`; `GitHubRepos` maps a folder to a different repo, and `"-"` marks one with no public repo (Media Share Mapper) |
 | `UpdateCheck` | `true` shows the **Updates** button (the newer-version check stays off on each PC until you press it) |
 | `WindowWidth`, `WindowHeight` | Window size: 1400 by 740 |
 | `DefaultCategory` | Section for tools that don't have one |

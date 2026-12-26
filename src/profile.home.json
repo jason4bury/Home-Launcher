@@ -21,6 +21,8 @@
   },
   "SectionTabs": true,
   "UpdateCheck": true,
+  "GitHubOwner": "jason4bury",
+  "GitHubRepos": { "Media-Share-Mapper": "-" },
   "WindowWidth": 1400,
   "WindowHeight": 740,
   "DefaultCategory": "Tools",
