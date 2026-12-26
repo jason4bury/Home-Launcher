@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.28] - 2026-12-26
+### Changed
+- Launcher Engine 1.20: easier-to-see scrollbars in the light look: the scrollbar handle is now a darker shade, so it stands out from the window behind it. The dark look is unchanged.
+
 ## [1.27] - 2026-12-26
 ### Added
 - Launcher Engine 1.19: an optional **newer version on GitHub** badge. It is off to start with; **Updates: Off**
