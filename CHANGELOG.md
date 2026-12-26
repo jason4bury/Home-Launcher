@@ -6,6 +6,16 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.27] - 2026-12-26
+### Added
+- Launcher Engine 1.19: an optional **newer version on GitHub** badge. It is off to start with; **Updates: Off**
+  (next to View) turns it on. Once a day the launcher then asks GitHub for each public app's newest release, and when
+  it is newer than the version on this PC the tile shows a small **v1.xx available** badge; click it to open the
+  release page. No account, token or personal details are sent; private tools and private repos are skipped; each
+  request gives up after 15 seconds, and if GitHub says too many checks for now it waits and notes it in
+  `launcher.log`. Help explains it.
+- About says what's new in 1.27.
+
 ## [1.26] - 2026-12-19
 ### Added
 - Launcher Engine 1.18: a loading popup while the launcher starts, with its logo, a progress bar and which app it is

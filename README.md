@@ -6,7 +6,7 @@
 
 One window that lists every Home tool, shows its version and opens it, its folder, its help guide or its GitHub repo.
 
-![Version](https://img.shields.io/badge/version-v1.26-blue) ![Platform](https://img.shields.io/badge/platform-Windows-0078D6) ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207-5391FE) ![Licence](https://img.shields.io/badge/licence-MIT-green) ![Last commit](https://img.shields.io/github/last-commit/jason4bury/Home-Launcher)
+![Version](https://img.shields.io/badge/version-v1.27-blue) ![Platform](https://img.shields.io/badge/platform-Windows-0078D6) ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207-5391FE) ![Licence](https://img.shields.io/badge/licence-MIT-green) ![Last commit](https://img.shields.io/github/last-commit/jason4bury/Home-Launcher)
 
 ## ✨ Features
 
@@ -22,7 +22,8 @@ A PowerShell/WPF window built on the shared Launcher Engine. It looks in the Hom
 - **Private tools stay hidden.** Nothing in `E:\Created\Private\` is shown until you press **Unlock** (or Ctrl+Shift+U) and type the launcher password. They hide again when you press **Lock** (the same button) or Ctrl+Shift+U, after 10 minutes without using the launcher, or when it closes.
 - **Opens the vault.** Once `E:\Created\_vault\Private.vhdx` exists, the same password also attaches and unlocks that BitLocker container, and locking or closing the launcher locks it again.
 - **Loading popup.** With so many tools to read, the launcher takes a few seconds to open, so a small popup shows a progress bar and which app it's reading until the window appears.
-- No internet lookups, nothing installed, settings in `%APPDATA%`. No exe: the release is the script itself, with the engine and profile beside it.
+- **Newer version on GitHub** (optional, off to start with). Press **Updates: Off** to turn it on: once a day the launcher asks GitHub for each public app's newest release, and a tile whose app has a newer one shows a small **v1.xx available** badge that opens the release page. Handy on the PCs that got the tools from the kit. No account or personal details are sent, private tools and repos are skipped, and each request gives up after 15 seconds.
+- No other internet lookups, nothing installed, settings in `%APPDATA%`. No exe: the release is the script itself, with the engine and profile beside it.
 
 ## 🖼️ Screenshots
 
@@ -33,13 +34,13 @@ A PowerShell/WPF window built on the shared Launcher Engine. It looks in the Hom
 - Windows 10 or 11 with Windows PowerShell 5.1 (or PowerShell 7).
 - The Home tools in the house-style layout: `Home\<Tool>\Builds\` and `Home\<Tool>\Source\`, with private tools beside Home in `E:\Created\Private\<Tool>\`.
 - For the vault: Windows Pro or higher (BitLocker), and an administrator account to accept the UAC prompt.
-- To run from the repo or build a release: the Launcher Engine (v1.04 or later) at `E:\Created\_shared\Launcher-Engine\Source\`. It is a private repo; each release carries a copy of it.
+- To run from the repo or build a release: the Launcher Engine (v1.19 or later) at `E:\Created\_shared\Launcher-Engine\Source\`. It is a private repo; each release carries a copy of it.
 
 ## 📦 Installation
 
-1. Download `Home-Launcher-v1.26.zip` from the [latest release](../../releases/latest).
+1. Download `Home-Launcher-v1.27.zip` from the [latest release](../../releases/latest).
 2. Right-click the zip, choose **Properties**, tick **Unblock** and click OK, *before* extracting it. Files from the internet carry Windows' Mark of the Web, which makes Windows warn about or block scripts.
-3. Extract it into `Home\Home-Launcher\Builds\`. You get a `Home Launcher v1.26` folder, and from there the launcher finds the tools in `Home\` with no setup. Anywhere else, use **Tools folder...** once to point it at the Home folder.
+3. Extract it into `Home\Home-Launcher\Builds\`. You get a `Home Launcher v1.27` folder, and from there the launcher finds the tools in `Home\` with no setup. Anywhere else, use **Tools folder...** once to point it at the Home folder.
 4. Double-click **Home Launcher.cmd** in that folder. It makes a **Home Launcher** shortcut in the folder and in the Start menu, then starts the launcher.
 
 From then on, start it from the shortcut or the Start menu, and pin it to the taskbar if you like: it starts without a console window and shows its own icon. For a new version, extract it and run its Home Launcher.cmd once; the Start menu shortcut then points at the new folder. Settings are kept in `%APPDATA%\Home Launcher`, so they carry over.
@@ -88,6 +89,7 @@ To set up the vault, follow "Vault setup" in the Launcher & GitHub Standards Pro
 | `Theme` | `Accent`, `AccentText`, `Highlight` and `Background` colours |
 | `Categories` | The order the sections (tabs) are shown in |
 | `SectionTabs` | `true` shows the sections as tabs |
+| `UpdateCheck` | `true` shows the **Updates** button (the newer-version check stays off on each PC until you press it) |
 | `WindowWidth`, `WindowHeight` | Window size: 1400 by 740 |
 | `DefaultCategory` | Section for tools that don't have one |
 | `HideCategories` | Categories to leave out (`After Hours`, which has its own launcher) |
@@ -99,9 +101,9 @@ To set up the vault, follow "Vault setup" in the Launcher & GitHub Standards Pro
 | `IdleLockMinutes` | Minutes without use before private tools hide again (`0` = only on close) |
 | `Vault` | `Image` (`..\..\_vault\Private.vhdx`) and `MountPath` (`..\..\Private`) |
 
-Private tools are found by their folder, so their names are never in the profile. To rename a section, change `Category` in the tools' `launcher.json` files and the name in `Categories`. A tool can also carry its own `launcher.json` (in its project folder or `Source\`) to set `Name`, `Category`, `Description`, `Icon`, `Help`, `RequireAdmin`, `Private`, `Hidden`, `Target`, `RunMode` or `Url`. It wins over the profile. Tools with a script release need no `Target`: the launcher finds `Builds\<App Name>.lnk` by itself.
+Private tools are found by their folder, so their names are never in the profile. To rename a section, change `Category` in the tools' `launcher.json` files and the name in `Categories`. A tool can also carry its own `launcher.json` (in its project folder or `Source\`) to set `Name`, `Category`, `Description`, `Icon`, `Help`, `Repo` / `GitHubRepo` (`owner/repo`, for the update check when the tool has no git folder), `RequireAdmin`, `Private`, `Hidden`, `Target`, `RunMode` or `Url`. It wins over the profile. Tools with a script release need no `Target`: the launcher finds `Builds\<App Name>.lnk` by itself.
 
-Settings saved on the PC are in `%APPDATA%\Home Launcher\settings.json`: the folder chosen with **Tools folder...**, the look, the view, the last tab and the password hash. Delete the file to go back to the default folder and choose a new password.
+Settings saved on the PC are in `%APPDATA%\Home Launcher\settings.json`: the folder chosen with **Tools folder...**, the look, the view, the last tab, the password hash and whether **Updates** is on. The update check keeps its answers in `update-check.json` and notes anything it couldn't check in `launcher.log`, both in the same folder. Delete the file to go back to the default folder and choose a new password.
 
 ## 📝 Changelog
 

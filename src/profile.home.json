@@ -20,6 +20,7 @@
     "MountPath": "..\\..\\Private"
   },
   "SectionTabs": true,
+  "UpdateCheck": true,
   "WindowWidth": 1400,
   "WindowHeight": 740,
   "DefaultCategory": "Tools",
