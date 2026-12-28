@@ -9,7 +9,7 @@ All notable changes to this project are documented here. The format follows
 ## [1.29] - 2026-12-28
 ### Changed
 - New tabs that fit what's in them: Music, Listen & Watch, Films & TV, Media Server, Video & Audio Tools, Games & Hobbies, Home & Family, Windows, Installs & Updates, Files & Drives, Network & Servers, and Private.
-  Server & Network, PC & Windows, Fun & Home and Reference are gone. The private server tools (such as Port Map and Device Status) now sit on Network & Servers once unlocked, like Database Backup already did.
+  Server & Network, PC & Windows, Fun & Home and Reference are gone. The window is wider (1720, was 1400) so all the tabs fit on one line. The private server tools (such as Port Map and Device Status) now sit on Network & Servers once unlocked, like Database Backup already did.
 - Launcher Engine 1.21: Help in pages, laid out like the other Home apps' Help (topic buttons along the top).
 - About says what's new in 1.29.
 

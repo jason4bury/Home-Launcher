@@ -91,7 +91,7 @@ To set up the vault, follow "Vault setup" in the Launcher & GitHub Standards Pro
 | `SectionTabs` | `true` shows the sections as tabs |
 | `GitHubOwner`, `GitHubRepos` | `jason4bury`: on a PC without the tools' `.git` folders (one set up from the kit), each public app's repo is `jason4bury/<folder name>`; `GitHubRepos` maps a folder to a different repo, and `"-"` marks one with no public repo (Media Share Mapper) |
 | `UpdateCheck` | `true` shows the **Updates** button (the newer-version check stays off on each PC until you press it) |
-| `WindowWidth`, `WindowHeight` | Window size: 1400 by 740 |
+| `WindowWidth`, `WindowHeight` | Window size: 1720 by 740 (wide enough for every tab on one line) |
 | `DefaultCategory` | Section for tools that don't have one |
 | `HideCategories` | Categories to leave out (`After Hours`, which has its own launcher) |
 | `Exclude` | Folders to skip: the launcher itself, `Private` (scanned separately once unlocked) and the Launcher Engine (a library, not a tool) |

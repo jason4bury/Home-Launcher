@@ -23,7 +23,7 @@
   "UpdateCheck": true,
   "GitHubOwner": "jason4bury",
   "GitHubRepos": { "Media-Share-Mapper": "-" },
-  "WindowWidth": 1400,
+  "WindowWidth": 1720,
   "WindowHeight": 740,
   "DefaultCategory": "Tools",
   "Categories": ["Music", "Listen & Watch", "Films & TV", "Media Server", "Video & Audio Tools", "Games & Hobbies", "Home & Family", "Windows", "Installs & Updates", "Files & Drives", "Network & Servers", "Private"],
