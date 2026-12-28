@@ -26,7 +26,7 @@
   "WindowWidth": 1400,
   "WindowHeight": 740,
   "DefaultCategory": "Tools",
-  "Categories": ["Music", "Films & TV", "Server & Network", "PC & Windows", "Fun & Home", "Reference", "Private"],
+  "Categories": ["Music", "Listen & Watch", "Films & TV", "Media Server", "Video & Audio Tools", "Games & Hobbies", "Home & Family", "Windows", "Installs & Updates", "Files & Drives", "Network & Servers", "Private"],
   "HideCategories": ["After Hours"],
   "Exclude": ["Home-Launcher", "Launcher-Engine"],
   "Tools": {

@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.29] - 2026-12-28
+### Changed
+- New tabs that fit what's in them: Music, Listen & Watch, Films & TV, Media Server, Video & Audio Tools, Games & Hobbies, Home & Family, Windows, Installs & Updates, Files & Drives, Network & Servers, and Private.
+  Server & Network, PC & Windows, Fun & Home and Reference are gone. The private server tools (such as Port Map and Device Status) now sit on Network & Servers once unlocked, like Database Backup already did.
+- Launcher Engine 1.21: Help in pages, laid out like the other Home apps' Help (topic buttons along the top).
+- About says what's new in 1.29.
+
 ## [1.28] - 2026-12-26
 ### Changed
 - Launcher Engine 1.20: easier-to-see scrollbars in the light look: the scrollbar handle is now a darker shade, so it stands out from the window behind it. The dark look is unchanged.

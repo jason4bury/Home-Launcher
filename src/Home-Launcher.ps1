@@ -42,12 +42,12 @@
 #  entry and the release folder ("Home Launcher v1.03").
 # ------------------------------------------------------------------------
 $script:AppName      = 'Home Launcher'
-$script:AppVersion   = '1.28'
-$script:AppDate      = '2026-12-26'
+$script:AppVersion   = '1.29'
+$script:AppDate      = '2026-12-28'
 $script:AppCopyright = 'Copyright (c) 2026 Jason Rhodes'
 $script:AppId        = 'jason4bury.Home-Launcher'   # taskbar ID; New-HomeLauncherShortcut.ps1 uses the same one
-$script:MinEngine    = '1.20'                       # the easier-to-see scrollbar in the light look
-$script:AppNote      = 'New in 1.28: the scrollbar is easier to see in the light look.'
+$script:MinEngine    = '1.21'                       # Help in pages
+$script:AppNote      = 'New in 1.29: new tabs that fit what''s in them, and Help in pages like the other Home apps.'
 
 # WPF needs a single-threaded apartment. The shortcut and powershell.exe
 # -STA already are; relaunch anything else (e.g. some pwsh hosts), hidden.
